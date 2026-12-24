@@ -8,7 +8,9 @@
 
 ## 🗺️ Offline maps for players
 
-I’m **fatalist_btw**, the creator of **BPS MAPS**. I make offline game maps. I might build websites and mobile apps in the future.
+I’m **fatalist_btw**, the creator of **BPS MAPS**. I make offline game maps. I bring separate maps and tools together in one project, with a focus on simple navigation and a clean interface.
+
+I might build websites and mobile apps in the future.
 
 🔸 **Maps**　Offline atlases for PC, iOS and Android  
 🔸 **Tools**　Landmark search, filters and route planning  
@@ -17,7 +19,7 @@ I’m **fatalist_btw**, the creator of **BPS MAPS**. I make offline game maps. I
 
 ### 📍 The Long Dark · v1.0.0
 
-The atlas covers **22 regions and transition zones**. Both the interactive map and the **100-page PDF** work offline.
+I combined maps of **22 regions and transition zones** into a single atlas. You can search for landmarks, filter markers and plan routes between regions without switching tabs. Both the interactive map and the **100-page PDF** work offline.
 
 **[🧭 Get the atlas](https://github.com/btwProjectStudio/tld-atlas#en)** · [Report a map error](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=map.yml) · [Report an atlas issue](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=viewer.yml)
 
@@ -39,7 +41,9 @@ Donations are optional. Thank you for helping BPS MAPS grow!
 
 ## 🗺️ Офлайн-карты для игроков
 
-Я **fatalist_btw**, автор **BPS MAPS**. Делаю офлайн-карты для игр. В будущем, возможно, займусь разработкой сайтов и мобильных приложений.
+Я **fatalist_btw**, автор **BPS MAPS**. Делаю офлайн-карты для игр. Объединяю разрозненные карты и инструменты в одном проекте. В интерфейсе для меня главное — удобная навигация и лаконичный дизайн.
+
+В будущем, возможно, займусь разработкой сайтов и мобильных приложений.
 
 🔸 **Карты**　Офлайн-атласы для ПК, iOS и Android  
 🔸 **Инструменты**　Поиск ориентиров, фильтры и маршруты  
@@ -48,7 +52,7 @@ Donations are optional. Thank you for helping BPS MAPS grow!
 
 ### 📍 The Long Dark · v1.0.0
 
-В атласе **22 региона и переходные зоны**. Интерактивная карта и **PDF-атлас на 100 страниц** работают без интернета.
+Я собрал карты **22 регионов и переходных зон** в единый атлас. Теперь можно найти ориентир, выбрать нужные метки и проложить маршрут между регионами, не переключаясь между вкладками. Интерактивная карта и **PDF-атлас на 100 страниц** работают без интернета.
 
 **[🧭 Скачать атлас](https://github.com/btwProjectStudio/tld-atlas#ru)** · [Ошибка на карте](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=map-ru.yml) · [Проблема с атласом](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=viewer-ru.yml)
 
