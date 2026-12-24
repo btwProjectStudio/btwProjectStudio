@@ -12,8 +12,8 @@ Find a hatchet near Mystery Lake without revealing every cache on Great Bear. St
 Interactive HTML map with search, filters and routes · PDF atlas for iOS and Android  
 Интерактивная HTML-карта с поиском, фильтрами и маршрутами · PDF-атлас для iOS и Android
 
-Assembly, interface, RU/EN localization — fatalist_btw / btw Project Studio  
-Сборка, интерфейс, RU/EN локализация — fatalist_btw / btw Project Studio
+Assembly, interface, RU/EN localization — [fatalist_btw](https://steamcommunity.com/sharedfiles/filedetails/?id=3861265813) / btw Project Studio  
+Сборка, интерфейс, RU/EN локализация — [fatalist_btw](https://steamcommunity.com/sharedfiles/filedetails/?id=3861265813) / btw Project Studio
 
 [Atlas · Атлас](https://github.com/btwProjectStudio/tld-atlas)   ·   [Report a map error · Сообщить об ошибке](https://github.com/btwProjectStudio/tld-atlas/issues/new/choose)
 
