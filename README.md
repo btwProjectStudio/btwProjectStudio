@@ -17,7 +17,7 @@ I might build websites and mobile apps in the future.
 🔸 **Web**　`HTML`　`CSS`　`JS`　`PHP`  
 🔸 **Atlas build**　`Node.js`　`Python`
 
-### 📍 The Long Dark · v1.0.0
+### 📍 The Long Dark · v1.0.0beta
 
 I combined maps of **22 regions and transition zones** into a single atlas. You can search for landmarks, filter markers and plan routes between regions without switching tabs. Both the interactive map and the **100-page PDF** work offline.
 
@@ -50,7 +50,7 @@ Donations are optional. Thank you for helping BPS MAPS grow!
 🔸 **Веб-разработка**　`HTML`　`CSS`　`JS`　`PHP`  
 🔸 **Сборка атласа**　`Node.js`　`Python`
 
-### 📍 The Long Dark · v1.0.0
+### 📍 The Long Dark · v1.0.0beta
 
 Я собрал карты **22 регионов и переходных зон** в единый атлас. Теперь можно найти ориентир, выбрать нужные метки и проложить маршрут между регионами, не переключаясь между вкладками. Интерактивная карта и **PDF-атлас на 100 страниц** работают без интернета.
 
