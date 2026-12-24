@@ -8,7 +8,7 @@
 
 ## 🗺️ Offline maps for players
 
-I’m **fatalist_btw**, the creator of **BPS MAPS**. I build tools that let you find one thing without spoiling the rest of the game.
+I’m **fatalist_btw**, the creator of **BPS MAPS**. I make offline game maps. I might build websites and mobile apps in the future.
 
 🔸 **Maps**　Offline atlases for PC, iOS and Android  
 🔸 **Tools**　Landmark search, filters and route planning  
@@ -17,9 +17,7 @@ I’m **fatalist_btw**, the creator of **BPS MAPS**. I build tools that let you 
 
 ### 📍 The Long Dark · v1.0.0
 
-**Mystery Lake → Lake Cabins → Hatchet**
-
-Turn on just the hatchet filter. Keep every other cache a surprise. Explore **22 regions and transition zones** in the interactive HTML map or take the **100-page PDF** offline.
+The atlas covers **22 regions and transition zones**. Both the interactive map and the **100-page PDF** work offline.
 
 **[🧭 Get the atlas](https://github.com/btwProjectStudio/tld-atlas#en)** · [Report a map error](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=map.yml) · [Report an atlas issue](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=viewer.yml)
 
@@ -41,7 +39,7 @@ Donations are optional. Thank you for helping BPS MAPS grow!
 
 ## 🗺️ Офлайн-карты для игроков
 
-Я **fatalist_btw**, автор **BPS MAPS**. Делаю инструменты, с которыми можно найти одну нужную вещь и не раскрыть все секреты игры.
+Я **fatalist_btw**, автор **BPS MAPS**. Делаю офлайн-карты для игр. В будущем, возможно, займусь разработкой сайтов и мобильных приложений.
 
 🔸 **Карты**　Офлайн-атласы для ПК, iOS и Android  
 🔸 **Инструменты**　Поиск ориентиров, фильтры и маршруты  
@@ -50,9 +48,7 @@ Donations are optional. Thank you for helping BPS MAPS grow!
 
 ### 📍 The Long Dark · v1.0.0
 
-**Загадочное озеро → Домики у озера → Топор**
-
-Включи только метки топора. Остальные тайники откроешь сам. Исследуй **22 региона и переходные зоны** на интерактивной HTML-карте или возьми с собой **PDF-атлас на 100 страниц**.
+В атласе **22 региона и переходные зоны**. Интерактивная карта и **PDF-атлас на 100 страниц** работают без интернета.
 
 **[🧭 Скачать атлас](https://github.com/btwProjectStudio/tld-atlas#ru)** · [Ошибка на карте](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=map-ru.yml) · [Проблема с атласом](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=viewer-ru.yml)
 
