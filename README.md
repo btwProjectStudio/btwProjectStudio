@@ -2,7 +2,7 @@
 <h1 align="center">btw Project Studio</h1>
 <p align="center">Offline game maps in English and Russian<br>Офлайн-карты игр на русском и английском</p>
 
-### BPS MAPS  /  The Long Dark
+### BPS MAPS  /  The Long Dark · v1.0.0
 
 Find a hatchet near Mystery Lake without revealing every cache on Great Bear. Start with a blank map, turn on just one filter and plan the trip back.
 
@@ -16,6 +16,14 @@ Assembly, interface, RU/EN localization — fatalist_btw / btw Project Studio
 Сборка, интерфейс, RU/EN локализация — fatalist_btw / btw Project Studio
 
 [Atlas · Атлас](https://github.com/btwProjectStudio/tld-atlas)   ·   [Report a map error · Сообщить об ошибке](https://github.com/btwProjectStudio/tld-atlas/issues/new/choose)
+
+### ❤️ Support BPS MAPS · Поддержать BPS MAPS
+
+**My goal is to keep every atlas free for everyone, with no subscriptions, ads or paid features.** Donations help pay for tools, keep maps up to date and create atlases for more games.
+
+**Моя цель — сохранить все атласы бесплатными для каждого игрока, без подписок, рекламы и платных функций.** Пожертвования помогают оплачивать инструменты, обновлять карты и создавать атласы для других игр.
+
+[Donate via DonationAlerts · Поддержать деньгами](https://www.donationalerts.com/r/fatalist_btw)
 
 ---
 
