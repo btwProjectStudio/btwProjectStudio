@@ -1,19 +1,27 @@
-<p align="center"><img src="BPS-MAPS.jpg" width="144" alt="BPS MAPS"></p>
+<p align="center"><img src="BPS-MAPS.jpg" width="136" alt="BPS MAPS"></p>
 <h1 align="center">btw Project Studio</h1>
-
-### BPS MAPS · The Long Dark · v1.0.0
+<p align="center"><strong>🧭 BPS MAPS　·　fatalist_btw</strong></p>
 
 **[English](#en) · [Русский](#ru)**
 
 <a name="en"></a>
 
-## Offline game maps
+## 🗺️ Offline maps for players
 
-Looking for a hatchet near Mystery Lake? Start with a spoiler-free map, turn on one filter and plan your way back.
+I’m **fatalist_btw**, the creator of **BPS MAPS**. I build tools that let you find one thing without spoiling the rest of the game.
 
-**22 regions and transition zones** · Interactive HTML map with search, filters and routes · PDF atlas for iOS and Android
+🔸 **Maps**　Offline atlases for PC, iOS and Android  
+🔸 **Tools**　Landmark search, filters and route planning  
+🔸 **Web**　`HTML`　`CSS`　`JS`　`PHP`  
+🔸 **Atlas build**　`Node.js`　`Python`
 
-**[🗺️ Open the atlas guide](https://github.com/btwProjectStudio/tld-atlas#en)** · [Report a map error](https://github.com/btwProjectStudio/tld-atlas/issues/new/choose)
+### 📍 The Long Dark · v1.0.0
+
+**Mystery Lake → Lake Cabins → Hatchet**
+
+Turn on just the hatchet filter. Keep every other cache a surprise. Explore **22 regions and transition zones** in the interactive HTML map or take the **100-page PDF** offline.
+
+**[🧭 Get the atlas](https://github.com/btwProjectStudio/tld-atlas#en)** · [Report a map error](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=map.yml) · [Report an atlas issue](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=viewer.yml)
 
 Assembly, interface, RU/EN localization — [fatalist_btw / btw Project Studio](https://steamcommunity.com/sharedfiles/filedetails/?id=3861265813)
 
@@ -31,13 +39,22 @@ Donations are optional. Thank you for helping BPS MAPS grow!
 
 <a name="ru"></a>
 
-## Офлайн-карты игр
+## 🗺️ Офлайн-карты для игроков
 
-Ищешь топор у Загадочного озера? Открой карту без спойлеров, включи один фильтр и проложи обратный путь.
+Я **fatalist_btw**, автор **BPS MAPS**. Делаю инструменты, с которыми можно найти одну нужную вещь и не раскрыть все секреты игры.
 
-**22 региона и переходные зоны** · Интерактивная HTML-карта с поиском, фильтрами и маршрутами · PDF-атлас для iOS и Android
+🔸 **Карты**　Офлайн-атласы для ПК, iOS и Android  
+🔸 **Инструменты**　Поиск ориентиров, фильтры и маршруты  
+🔸 **Веб-разработка**　`HTML`　`CSS`　`JS`　`PHP`  
+🔸 **Сборка атласа**　`Node.js`　`Python`
 
-**[🗺️ Открыть руководство по атласу](https://github.com/btwProjectStudio/tld-atlas#ru)** · [Сообщить об ошибке на карте](https://github.com/btwProjectStudio/tld-atlas/issues/new/choose)
+### 📍 The Long Dark · v1.0.0
+
+**Загадочное озеро → Домики у озера → Топор**
+
+Включи только метки топора. Остальные тайники откроешь сам. Исследуй **22 региона и переходные зоны** на интерактивной HTML-карте или возьми с собой **PDF-атлас на 100 страниц**.
+
+**[🧭 Скачать атлас](https://github.com/btwProjectStudio/tld-atlas#ru)** · [Ошибка на карте](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=map-ru.yml) · [Проблема с атласом](https://github.com/btwProjectStudio/tld-atlas/issues/new?template=viewer-ru.yml)
 
 Сборка, интерфейс, RU/EN локализация — [fatalist_btw / btw Project Studio](https://steamcommunity.com/sharedfiles/filedetails/?id=3861265813)
 
@@ -49,8 +66,4 @@ Donations are optional. Thank you for helping BPS MAPS grow!
 
 Поддержка добровольная. Спасибо, что помогаете развивать проект!
 
-**[❤️ Поддержать деньгами через DonationAlerts](https://www.donationalerts.com/r/fatalist_btw)**
-
----
-
-**fatalist_btw** · [Twitch](https://www.twitch.tv/fatalist_btw) · [YouTube](https://www.youtube.com/@fatalist_btw)
+**[❤️ Поддержать деньгами через DonationAlerts](https://www.donationalerts.com/r/fatalist_btw)** · [Twitch](https://www.twitch.tv/fatalist_btw) · [YouTube](https://www.youtube.com/@fatalist_btw)
