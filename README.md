@@ -10,11 +10,11 @@
 
 I build **BPS MAPS** to help players plan their next trip, find shelter and remember what they left behind. The maps work offline, and you choose which spoilers to reveal.
 
-**The Long Dark · v2.0.0 beta** brings together 28 maps, 72 filters, floor plans and a separate journal for each run. Switch between English, Russian and Spanish with the globe menu.
+**The Long Dark · v3.0.0 beta** brings together 28 maps, 7,367 markers, region navigation, floor plans and a journal for each run. Switch between English, Russian and Spanish with the globe menu.
 
-[Open the map](https://btwprojectstudio.github.io/tld-atlas/?lang=en) · [Download](https://github.com/btwProjectStudio/tld-atlas/releases/tag/v2.0.0-beta) · [See the demos](https://github.com/btwProjectStudio/tld-atlas/blob/main/UPDATES.md#en) · [Send feedback](https://docs.google.com/forms/d/e/1FAIpQLSf4JBuH1BezB1tzJLGtaSxlQr1emSAM10YREAGBq3yZV-Q9Rg/viewform)
+[Open the map](https://btwprojectstudio.github.io/tld-atlas/?lang=en) · [Latest release](https://github.com/btwProjectStudio/tld-atlas/releases/latest) · [See the demos](https://github.com/btwProjectStudio/tld-atlas/blob/main/UPDATES.md#en) · [Send feedback](https://docs.google.com/forms/d/e/1FAIpQLSf4JBuH1BezB1tzJLGtaSxlQr1emSAM10YREAGBq3yZV-Q9Rg/viewform)
 
-[Support the project](https://www.donationalerts.com/r/fatalist_btw) · [Version history and plans for v3.0.0 stable](https://github.com/btwProjectStudio/tld-atlas/blob/main/CHANGELOG.md#en)
+[Support the project](https://www.donationalerts.com/r/fatalist_btw) · [Version history and roadmap](https://github.com/btwProjectStudio/tld-atlas/blob/main/CHANGELOG.md#en)
 
 ---
 
@@ -24,11 +24,11 @@ I build **BPS MAPS** to help players plan their next trip, find shelter and reme
 
 Я делаю **BPS MAPS**, чтобы ты мог спланировать вылазку, найти укрытие и вспомнить, где оставил припасы. Карты работают без сети. Ты сам решаешь, какие метки раскрывать.
 
-**The Long Dark · v2.0.0 beta** объединяет 28 карт, 72 фильтра, планы этажей и отдельный журнал для каждого прохождения. В меню с глобусом доступны русский, английский и испанский.
+**The Long Dark · v3.0.0 beta** объединяет 28 карт, 7 367 меток, навигацию между регионами, планы этажей и журнал для каждого прохождения. В меню с глобусом доступны русский, английский и испанский.
 
-[Открыть карту](https://btwprojectstudio.github.io/tld-atlas/?lang=ru) · [Скачать](https://github.com/btwProjectStudio/tld-atlas/releases/tag/v2.0.0-beta) · [Посмотреть примеры](https://github.com/btwProjectStudio/tld-atlas/blob/main/UPDATES.md#ru) · [Написать нам](https://docs.google.com/forms/d/e/1FAIpQLSf4JBuH1BezB1tzJLGtaSxlQr1emSAM10YREAGBq3yZV-Q9Rg/viewform)
+[Открыть карту](https://btwprojectstudio.github.io/tld-atlas/?lang=ru) · [Актуальный релиз](https://github.com/btwProjectStudio/tld-atlas/releases/latest) · [Посмотреть примеры](https://github.com/btwProjectStudio/tld-atlas/blob/main/UPDATES.md#ru) · [Написать нам](https://docs.google.com/forms/d/e/1FAIpQLSf4JBuH1BezB1tzJLGtaSxlQr1emSAM10YREAGBq3yZV-Q9Rg/viewform)
 
-[Поддержать проект](https://www.donationalerts.com/r/fatalist_btw) · [История версий и планы на v3.0.0 stable](https://github.com/btwProjectStudio/tld-atlas/blob/main/CHANGELOG.md#ru)
+[Поддержать проект](https://www.donationalerts.com/r/fatalist_btw) · [История версий и планы](https://github.com/btwProjectStudio/tld-atlas/blob/main/CHANGELOG.md#ru)
 
 `HTML` `CSS` `JavaScript` `Python`
 
@@ -40,8 +40,8 @@ I build **BPS MAPS** to help players plan their next trip, find shelter and reme
 
 ### 🧭 Mapas gratuitos para juegos de supervivencia
 
-Creo **BPS MAPS** para que puedas buscar refugio, planificar rutas y recordar dónde dejaste tus provisiones. Elige qué marcadores mostrar y lleva el atlas sin conexión.
+Creo **BPS MAPS** para que puedas buscar refugio, planificar rutas y recordar dónde dejaste tus provisiones. Elige qué marcadores mostrar y consulta el mapa sin conexión.
 
-**The Long Dark · v2.0.0 beta** incluye 28 mapas, 72 filtros, planos y un diario por partida. Elige español, inglés o ruso en el menú del globo.
+**The Long Dark · v3.0.0 beta** incluye 28 mapas, 7 367 marcadores, navegación entre regiones, planos y un diario por partida. Elige español, inglés o ruso en el menú del globo.
 
-[Abrir el mapa](https://btwprojectstudio.github.io/tld-atlas/?lang=es) · [Descargar](https://github.com/btwProjectStudio/tld-atlas/releases/download/v2.0.0-beta/BPS-Maps-v2.0.0-beta-RU-EN-ES.zip) · [Guía](https://github.com/btwProjectStudio/tld-atlas/blob/main/UPDATES.md#es) · [Enviar comentarios](https://docs.google.com/forms/d/e/1FAIpQLSf4JBuH1BezB1tzJLGtaSxlQr1emSAM10YREAGBq3yZV-Q9Rg/viewform) · [Apoyar](https://www.donationalerts.com/r/fatalist_btw)
+[Abrir el mapa](https://btwprojectstudio.github.io/tld-atlas/?lang=es) · [Última versión](https://github.com/btwProjectStudio/tld-atlas/releases/latest) · [Guía](https://github.com/btwProjectStudio/tld-atlas/blob/main/UPDATES.md#es) · [Enviar comentarios](https://docs.google.com/forms/d/e/1FAIpQLSf4JBuH1BezB1tzJLGtaSxlQr1emSAM10YREAGBq3yZV-Q9Rg/viewform) · [Apoyar](https://www.donationalerts.com/r/fatalist_btw)
